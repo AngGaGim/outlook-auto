@@ -71,7 +71,7 @@ flowchart TD
     end
 
     subgraph step4["步骤 4：去重与输出"]
-        dedup["对 QA 对进行哈希处理，移除重复项"] --> output[("输出语料文件：qa_corpus.csv")]
+        dedup["对 QA 对进行哈希处理，移除重复项"] --> output[("输出语料")]
     end
 
     to_json --> f1
