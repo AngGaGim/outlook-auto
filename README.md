@@ -2,7 +2,6 @@
 
 # outlook-auto 📧
 
----
 
 本项目通过Microsoft Graph Api 和 Oauth 操作 Outlook 邮件。
 
