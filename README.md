@@ -12,15 +12,12 @@
 - [x] 支持发送邮件
 - [x] 支持将邮件内容转换为 QA 语料库
 
----
 
 ## 前置条件
 - 拥有 Microsoft 账号及 Outlook 邮箱权限
 - 在 Azure 门户注册应用程序以获取 OAuth token
 - 配置 Python 环境，安装所需库（msgraph-sdk、requests 等）
 
-
----
 
 ## 操作步骤
 
@@ -35,7 +32,6 @@
 2. 为应用授予 `Mail.ReadWrite` 权限
 3. 使用客户端凭据流获取 token
 
----
 
 ### 2. 邮件操作
 
@@ -48,7 +44,6 @@
 - 使用 Python SDK（`msgraph-sdk`）。
 - 示例代码：参考 [msgraph-training-python](https://github.com/microsoftgraph/msgraph-training-python)
 
----
 
 ### 3. 数据处理流程
 
