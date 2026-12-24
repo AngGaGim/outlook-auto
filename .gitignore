@@ -6,7 +6,6 @@ corpus
 .DS_Store
 __pycache__/
 .ipynb_checkpoints/
-*.ipynb
 *.eml
 .env
 msgraph-training-python/
@@ -14,3 +13,4 @@ data/
 emails.json
 emails.csv
 emails.xlsx
+.cache
